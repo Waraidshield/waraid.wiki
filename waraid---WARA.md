@@ -180,7 +180,7 @@ In the future, we plan to establish a crypto-charity fund.
 
 **PROJECT INFORMATION**
 
-1. Contract Address: 0xf199A8782e06BEA4e6E1AcAe0397C7745960B5e0
+1. Contract Address: 0x37AeBfD8CCe85797f318efc385900E73BF5d3fDd
 
 2. Project Name: waraid   WARA
 
